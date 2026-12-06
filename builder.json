@@ -1,0 +1,18 @@
+{
+  "project": "GT3-revisited",
+  "platform": "ios",
+  "github": {
+    "owner": "impzr",
+    "repo": "GT3-revisited"
+  },
+  "provider": "github",
+  "codemagic": {},
+  "bitrise": {},
+  "ios": {},
+  "flutter": {
+    "watch": {}
+  },
+  "reactNative": {},
+  "kmp": {},
+  "mobai": {}
+}
