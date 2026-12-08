@@ -50,6 +50,9 @@ public:
     // Ours: the menu layout's L1 / R1 / SELECT / START (TouchControls::set_menu_top_row). Pages that
     // never read them return false.
     virtual bool touch_top_row() const { return true; }
+    // Ours: the driving layout's ghost and racing line buttons (TouchControls::set_switches): those the run has
+    // something to show or hide for.
+    virtual TouchSwitches touch_switches() const { return {}; }
     // Ours: the controls fade out while nobody touches them (TouchControls::set_fade): a race
     // that is only watched (replays, demonstrations).
     virtual bool touch_fades() const { return false; }
@@ -403,8 +406,10 @@ std::unique_ptr<Screen> make_jukebox_screen();
 std::unique_ptr<Screen> make_mods_screen();
 std::unique_ptr<Screen> make_new_livery_screen(); // a livery template for a car, into a mod (app/screen_new_livery.cpp)
 // Settings; `tab` picks the first page shown (SettingsTab order: 0 General .. 7 Disc & saves).
-// `to_game`: opened from the game's menus, which it returns to ("Back to game").
-std::unique_ptr<Screen> make_settings_screen(int tab = 0, bool to_game = false);
+// `to_game`: opened from the game's menus, which it returns to ("Back to game"). `focus`: a row to open on
+// (kSettingsFocusExpert: General's Expert mode switch, with its game's rules under it).
+std::unique_ptr<Screen> make_settings_screen(int tab = 0, bool to_game = false, int focus = 0);
+constexpr int kSettingsFocusExpert = 1;
 constexpr int kSettingsTabControls = 3;
 constexpr int kSettingsTabDisc = 7;
 // Settings -> Touch -> Customize layout: move, resize and hide the on-screen controls. `to_game`:
