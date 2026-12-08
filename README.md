@@ -2,7 +2,7 @@ This is an unsigned iOS build of GT3 Revisited Based on the original project by 
 
 Compiled automatically via GitHub Actions (macos-15-intel runner) using CMake and Xcode.
 
-The build is completely unsigned. You must use a sideloading tool like AltStore, SideClone, Sideloadly, or LiveContainer to sign and install this IPA on your device using your own Apple ID. Note that with a free Apple ID, the app will need to be re-signed every 7 days.
+The build is completely unsigned. You must use a sideloading tool like **AltStore**, **SideClone**, **Sideloadly**, or **LiveContainer** to sign and install this IPA on your device using your own Apple ID. Note that with a free Apple ID, the app will need to be re-signed every 7 days.
 
 *Disclaimer: This package contains no copyrighted game assets. You must use your own legally obtained Gran Turismo 3 A-Spec disc image/dump (.iso or .chd) to play
 ___________________
